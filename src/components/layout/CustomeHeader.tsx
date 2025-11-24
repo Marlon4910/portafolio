@@ -1,6 +1,15 @@
+import { useState } from "react"
 import { Button } from "../ui/Button"
 
 export const CustomeHeader = () => {
+    const [isMenuOpen, setIsMenuOpen] = useState(false)
+
+    const scrollToSection = (sectionId: string) => {
+        const element = document.getElementById(sectionId)
+        element?.scrollIntoView({ behavior: 'smooth' })
+        setIsMenuOpen(false)
+    }
+
     return (
         <nav className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur supports-backdrop-filter:bg-background/60">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -17,7 +26,7 @@ export const CustomeHeader = () => {
                             {['home', 'about', 'skills', 'projects', 'contact'].map((item) => (
                                 <button
                                     key={item}
-                                    // onClick={() => scrollToSection(item)}
+                                    onClick={() => scrollToSection(item)}
                                     className="px-3 py-2 rounded-md text-sm font-medium capitalize hover:bg-accent/10 transition-colors"
                                 >
                                     {item}
@@ -49,7 +58,7 @@ export const CustomeHeader = () => {
                 </div>
 
                 {/* Mobile Menu */}
-                {/* {isMenuOpen && (
+                {isMenuOpen && (
                     <div className="md:hidden pb-3 space-y-1">
                         {['home', 'about', 'skills', 'projects', 'contact'].map((item) => (
                             <button
@@ -61,7 +70,7 @@ export const CustomeHeader = () => {
                             </button>
                         ))}
                     </div>
-                )} */}
+                )}
             </div>
         </nav>
     )
