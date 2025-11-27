@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { Menu, X } from 'lucide-react'
 import { Button } from "../ui/Button"
 
 export const CustomeHeader = () => {
@@ -45,14 +46,14 @@ export const CustomeHeader = () => {
                     {/* Mobile Menu Button */}
                     <div className="md:hidden">
                         <button
-                            // onClick={() => setIsMenuOpen(!isMenuOpen)}
+                            onClick={() => setIsMenuOpen(!isMenuOpen)}
                             className="inline-flex items-center justify-center p-2 rounded-md hover:bg-accent/10"
                         >
-                            {/* {isMenuOpen ? (
+                            {isMenuOpen ? (
                                 <X className="h-6 w-6" />
                             ) : (
                                 <Menu className="h-6 w-6" />
-                            )} */}
+                            )}
                         </button>
                     </div>
                 </div>

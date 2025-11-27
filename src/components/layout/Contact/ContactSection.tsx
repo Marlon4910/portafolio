@@ -1,0 +1,46 @@
+import { Button } from "@/components/ui/Button"
+
+export const ContactSection = () => {
+    return (
+        <>
+            <section id="contact" className="py-20 bg-accent/5">
+                <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <div className="mb-8">
+                        <h2 className="text-4xl md:text-5xl font-bold mb-4">Contacto</h2>
+                        <p className="text-muted-foreground text-lg">
+                            ¿Tienes algún proyecto en mente? ¡Me encantaría saber de ti!
+                        </p>
+                    </div>
+
+                    <div className="space-y-6">
+                        <div>
+                            <h3 className="text-xl font-semibold mb-2">Email</h3>
+                            <a href="mailto:hello@example.com" className="text-accent hover:underline">
+                                hello@example.com
+                            </a>
+                        </div>
+
+                        <div>
+                            <h3 className="text-xl font-semibold mb-4">Redes Sociales</h3>
+                            <div className="flex justify-center gap-4">
+                                <a href="#" className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors">
+                                    {/* <Github className="w-6 h-6 text-accent" /> */}
+                                </a>
+                                <a href="#" className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors">
+                                    {/* <Linkedin className="w-6 h-6 text-accent" /> */}
+                                </a>
+                                <a href="#" className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors">
+                                    {/* <Twitter className="w-6 h-6 text-accent" /> */}
+                                </a>
+                            </div>
+                        </div>
+
+                        <Button size="lg" className="bg-accent hover:bg-accent/90">
+                            Enviar Mensaje
+                        </Button>
+                    </div>
+                </div>
+            </section>
+        </>
+    )
+}
