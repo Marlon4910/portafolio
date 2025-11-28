@@ -1,3 +1,5 @@
+import Foto from "../../../assets/Fotografia.jpg";
+import { Menu, X, Github, Linkedin, Twitter, Instagram, Mail, Download } from 'lucide-react'
 import { Button } from "@/components/ui/Button"
 interface Props {
     name: string
@@ -19,7 +21,7 @@ export const HeroContent = ({ name }: Props) => {
                         <div className="space-y-6 animate-fade-in">
                             <div>
                                 <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-2">
-                                    Bienvenido a mi portafolio
+                                    Bienvenid@ a mi portafolio
                                 </p>
                                 <h1 className="text-5xl md:text-7xl font-bold text-pretty">
                                     {name}
@@ -36,21 +38,43 @@ export const HeroContent = ({ name }: Props) => {
                             </p>
 
                             <div className="flex gap-4 pt-4">
-                                <a href="#" className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors">
-                                    {/* <Github className="w-5 h-5 text-accent" /> */}
+                                <a
+                                    href="https://github.com/Marlon4910"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors"
+                                >
+                                    <Github className="w-5 h-5 text-accent" />
                                 </a>
-                                <a href="#" className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors">
-                                    {/* <Linkedin className="w-5 h-5 text-accent" /> */}
+                                <a
+                                    href="https://www.linkedin.com/in/marlon-negrete-97582b272/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors"
+                                >
+                                    <Linkedin className="w-5 h-5 text-accent" />
                                 </a>
-                                <a href="#" className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors">
-                                    {/* <Twitter className="w-5 h-5 text-accent" /> */}
+                                <a
+                                    href="https://www.instagram.com/marlon_20701/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="p-3 rounded-full bg-accent/10 hover:bg-accent/20 transition-colors"
+                                >
+                                    <Instagram className="w-5 h-5 text-accent" />
                                 </a>
                             </div>
 
-                            <Button size="lg" className="bg-accent hover:bg-accent/90 w-full sm:w-auto">
-                                {/* <Mail className="w-4 h-4 mr-2" /> */}
-                                Contactarme
-                            </Button>
+                            <a
+                                // mailto:correo@ejemplo.com?subject=Solicitud%20de%20contacto&body=Hola%2C%20me%20gustaría%20hablar%20contigo.
+                                href="mailto:estevennegrete@gmail.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <Button size="lg" className="bg-accent hover:bg-accent/90 w-full sm:w-auto">
+                                    <Mail className="w-4 h-4 mr-2" />
+                                    Contactarme
+                                </Button>
+                            </a>
                         </div>
 
                         {/* Hero Image */}
@@ -79,7 +103,7 @@ export const HeroContent = ({ name }: Props) => {
 
                                 {/* Profile Image Placeholder */}
                                 <img
-                                    src="/professional-portrait.jpg"
+                                    src={Foto}
                                     alt="Profile"
                                     className="relative w-full h-full object-cover rounded-2xl"
                                 />

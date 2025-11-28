@@ -1,4 +1,4 @@
-
+import Foto from "../../../assets/Fotografia_Lab.jpg";
 export const AboutSection = () => {
     return (
         <>
@@ -18,12 +18,12 @@ export const AboutSection = () => {
                         {/* Info Grid */}
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             {[
-                                { label: 'Edad', value: '28' },
-                                { label: 'Residencia', value: 'USA' },
-                                { label: 'Email', value: 'email@example.com' },
-                                { label: 'Teléfono', value: '+012 3 123 456 789' },
+                                { label: 'Edad', value: '24' },
+                                { label: 'Residencia', value: 'Ecuador' },
+                                { label: 'Email', value: 'estevennegrete@gmail.com' },
+                                { label: 'Teléfono', value: '+593 99 825 1124' },
                                 { label: 'Freelance', value: 'Disponible' },
-                                { label: 'Experiencia', value: '5+ años' },
+                                // { label: 'Experiencia', value: '1' },
                             ].map((item, index) => (
                                 <div
                                     key={index}
@@ -38,7 +38,7 @@ export const AboutSection = () => {
                         {/* About Image */}
                         <div>
                             <img
-                                src="/team-working-office.jpg"
+                                src={Foto}
                                 alt="About"
                                 className="rounded-lg shadow-lg"
                             />
