@@ -4,6 +4,8 @@ const skills = [
     { skill: 'Modelado de piezas mecánicas' },
     { skill: 'Programación en python' },
     { skill: 'Elaboración de planos' },
+    { skill: 'Corte laser' },
+    { skill: 'SolidWorks' },
 ];
 const idioms = [
     { idioma: 'Ingles', nivel: 'B1' },

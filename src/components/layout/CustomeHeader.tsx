@@ -17,7 +17,7 @@ export const CustomeHeader = () => {
                 <div className="flex items-center justify-between h-16">
                     <div className="shrink-0">
                         <span className="text-2xl font-bold bg-linear-to-r from-accent to-purple-600 bg-clip-text text-transparent">
-                            Portfolio
+                            Portafolio
                         </span>
                     </div>
 

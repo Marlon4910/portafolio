@@ -1,3 +1,25 @@
+import RobotImage from "../../../assets/Robot_image.png";
+import AppMovilImage from "../../../assets/AplicacionMovil_image.png";
+import AppWebImage from "../../../assets/AppWeb_image.png";
+
+//Robot seguidor de luz basado en mecanismo Theo Jansen'
+const Proyects = [
+    {
+        title: 'Proyectos Mecatronicos',
+        description: 'Proyectos mecatronicos con PLC, Arduino, Esp 32, Python, SolidWorks, Corte laser, Impresión 3D',
+        image: RobotImage,
+    },
+    {
+        title: 'Proyectos Web',
+        description: 'Aplicación desarrolladas con React    , Nest.js, Typescript, TailwindCSS, Firebase',
+        image: AppWebImage,
+    },
+    {
+        title: 'Proyectos Moviles',
+        description: 'Aplicaciónes desarrolladas en React Navite CLI y con Framework Expo',
+        image: AppMovilImage,
+    },
+]
 
 export const ProjectsSection = () => {
     return (
@@ -10,23 +32,7 @@ export const ProjectsSection = () => {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {[
-                            {
-                                title: 'Proyecto 1',
-                                description: 'Diseño de interfaz moderna y responsiva',
-                                image: '/web-design-project.jpg',
-                            },
-                            {
-                                title: 'Proyecto 2',
-                                description: 'Aplicación web completa con backend',
-                                image: '/web-app-project.jpg',
-                            },
-                            {
-                                title: 'Proyecto 3',
-                                description: 'Campaña visual y branding',
-                                image: '/branding-project.jpg',
-                            },
-                        ].map((project, index) => (
+                        {Proyects.map((project, index) => (
                             <div
                                 key={index}
                                 className="group rounded-lg overflow-hidden border border-border hover:border-accent transition-all cursor-pointer"

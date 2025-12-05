@@ -1,5 +1,4 @@
-import { Button } from "@/components/ui/Button"
-import { Menu, X, Github, Linkedin, Twitter, Instagram, Mail, Download } from 'lucide-react'
+import { Github, Linkedin, Instagram } from 'lucide-react'
 
 export const ContactSection = () => {
     return (
@@ -52,10 +51,6 @@ export const ContactSection = () => {
                                 </a>
                             </div>
                         </div>
-
-                        <Button size="lg" className="bg-accent hover:bg-accent/90">
-                            Enviar Mensaje
-                        </Button>
                     </div>
                 </div>
             </section>
